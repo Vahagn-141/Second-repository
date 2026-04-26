@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="scriptjs" href="server.js">
+    <link rel="stylecss" href="style.css">
+</head>
+
+<body>
+
+    <form action="http://localhost:3000/post" method="post">
+        <input type="text" name="name" placeholder="name"><br>
+        <input type="text" name="title" placeholder="title"><br>
+        <input type="text" name="content" placeholder="content"><br>
+        <input type="text" name="author" placeholder="author"><br>
+        <input type="text" name="created_at" placeholder="created_at"><br>
+        <input type="submit" value="Submit">
+    </form>
+
+
+    <div class="products">
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Content</th>
+                <th>Author</th>
+                <th>Created At</th>
+            </tr>
+            <tbody class="tableProducts"></tbody>
+        </table>
+    </div>
+
+
+
+    <script>
+        fetch('http://localhost:3000/post')
+            .then(result => result.json())
+            .then(data => {
+                renderProducts(data)
+                products = data;
+
+            })
+        function renderProducts(products) {
+
+
+            let productsdiv = document.querySelector(".tableProducts")
+
+            productsdiv.innerHTML = ""
+            products.forEach(product => {
+                productsdiv.innerHTML += `<table class="tableStyle" border="1">
+                <th>${product.id}</th>
+                <td>${product.title}</td>
+                <td>${product.content}</td>
+                <td>${product.author}</td>
+                <td>${product.created_at}</td>
+                <td><button onclick="deleteProduct(${product.id})">Delete</button></td>
+                <td><button onclick="editProduct(${product.id})">Edit</button></td>
+            </table>`
+            });
+
+        }
+        function deleteProduct(id) {
+            fetch(`http://localhost:3000/post/${id}`, {
+                method: 'DELETE'
+            })
+                .then(result => result.json())
+                .then(data => {
+                    renderProducts(data)
+                })
+        }
+
+
+
+    </script>
+</body>
+
+</html>
