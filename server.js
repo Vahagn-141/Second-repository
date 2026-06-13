@@ -1,3 +1,4 @@
+import { log } from 'console';
 import express, { urlencoded } from 'express';
 import fs from 'fs';
 
@@ -7,39 +8,66 @@ app.use(express.json());
 app.use(urlencoded());
 app.use(express.static('public'));
 
-function getData(file){
+function getData(file) {
     let fileContent = fs.readFileSync(file, 'utf-8');
     let posts = JSON.parse(fileContent);
-
 
     return posts
 }
 
-function insertData(data, file){
+function insertData(data, file) {
     let content = JSON.stringify(data);
 
     fs.writeFileSync(file, content);
 }
 
 app.get('/post', (req, res) => {
-
-    res.json(getData('posts.json'));
-
-});
-
-app.post('/post', (req,res) => {{
-    const {title,content,author,created_at} = req.body;
-
     let posts = getData('posts.json');
 
-    posts.push({id : posts[posts.length - 1].id + 1, title, content, author, created_at});
+    const search = req.query.search;
 
-    res.send('ok').status(200);
+    const page = parseInt(req.query.page) || 1;
+    const limit = parseInt(req.query.total) || 10;
 
-    return insertData(posts,'posts.json')
-}})
+    if (search) {
+        posts = posts.filter(elem => {
+            if (
+                elem?.title?.toLowerCase()?.includes(search.toLowerCase()) ||
+                elem?.content?.toLowerCase()?.includes(search.toLowerCase()) ||
+                elem?.author?.toLowerCase()?.includes(search.toLowerCase()) ||
+                elem?.id == search
+            ) {
+                return true;
+            }
+            return false;
+        });
+    }
+    let total = posts.length;
+    let start = (page - 1) * limit;
+    let end = start + limit;
+    let currentProducts = posts.slice(start, end);
 
-app.delete('/post/:id', (req,res) => {
+    res.json({
+        page: page,
+        limit: limit,
+        total: total,
+        data: currentProducts
+    });
+});
+app.post('/post', (req, res) => {
+    {
+        const { title, content, author, created_at } = req.body;
+
+        let posts = getData('posts.json');
+
+        posts.push({ id: parseInt(posts[posts.length - 1].id) + 1, title, content, author, created_at });
+
+        res.send('ok').status(200);
+
+        return insertData(posts, 'posts.json')
+    }
+})
+app.delete('/post/:id', (req, res) => {
 
     const postId = req.params.id;
 
@@ -49,20 +77,50 @@ app.delete('/post/:id', (req,res) => {
 
     res.json(posts).status(200);
 
-    return insertData(posts,'posts.json')
+    return insertData(posts, 'posts.json')
 });
 
-app.post('/post/:id', (req,res) =>{
+app.get('/post/:id', (req, res) => {
 
     const postId = req.params.id;
 
     let posts = getData('posts.json');
 
-    posts = posts.file(post => {id, title, content, author, created_at})
+    const post = posts.find(post => post.id == postId);
 
-    res.send('Edited').status(200);
-    
-    return insertData(posts,'posts.json')
-})
+    res.json(post).status(200);
+
+    return insertData(posts, 'posts.json')
+});
+
+app.put('/post', (req, res) => {
+
+    const postId = req.body.id;
+
+    const { title, content, author, created_at } = req.body;
+
+    let posts = getData('posts.json');
+
+    posts = posts.map(elem => {
+        if (elem.id == postId) {
+            return {
+                title: title,
+                content: content,
+                author: author,
+                created_at: created_at,
+                id: elem.id
+            }
+        }
+
+        return elem
+    });
+
+    insertData(posts, 'posts.json');
+
+    res.json(posts).status(200);
+});
+
+
+
 
 app.listen(3000, () => console.log('runing'));

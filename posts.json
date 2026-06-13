@@ -1,1 +1,702 @@
-[{"id":2,"title":"Understanding Async/Await","content":"Async/await makes asynchronous code easier to read and write.","author":"Anna","created_at":"2026-04-19T09:30:00Z"},{"id":3,"title":"JavaScript Basics","content":"Learn variables, functions, and loops to get started.","author":"Arman","created_at":"2026-04-18T14:20:00Z"},{"id":5,"title":"Frontend vs Backend","content":"Frontend is what users see, backend handles logic and data.","author":"David","created_at":"2026-04-17T16:45:00Z"},{"id":6,"title":"CSS Flexbox Guide","content":"Flexbox helps you design flexible and responsive layouts.","author":"Lilit","created_at":"2026-04-17T11:00:00Z"},{"id":7,"title":"Git and GitHub","content":"Version control is essential for tracking code changes.","author":"Karen","created_at":"2026-04-16T18:25:00Z"},{"id":8,"title":"Debugging JavaScript","content":"Use console.log and browser dev tools to find errors.","author":"Narek","created_at":"2026-04-16T13:15:00Z"},{"id":9,"title":"HTML Structure","content":"HTML provides the structure of a web page.","author":"Sona","created_at":"2026-04-15T09:40:00Z"},{"id":10,"title":"Learning Programming","content":"Consistency and practice are key to mastering coding.","author":"Gor","created_at":"2026-04-15T08:00:00Z"},{"id":12,"title":"hghjg","content":"bnmbm","author":"mjhhh","created_at":"jfghf"}]
+[
+  {
+    "id": 1,
+    "title": "Introduction to Programming",
+    "content": "Programming is the process of creating instructions for computers.",
+    "author": "Anna",
+    "created_at": "2026-01-05T10:00:00Z"
+  },
+  {
+    "title": "Understanding Async/Await",
+    "content": "Async/await makes asynchronous code easier to read and write.",
+    "author": "Anna",
+    "created_at": "2026-04-19T09:30:00Z",
+    "id": 2
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Basics",
+    "content": "Learn variables, functions, and loops to get started.",
+    "author": "Arman",
+    "created_at": "2026-04-18T14:20:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Understanding Variables",
+    "content": "Variables are used to store data values in a program.",
+    "author": "David",
+    "created_at": "2026-01-12T14:20:00Z"
+  },
+  {
+    "title": "Frontend and Backend",
+    "content": "Frontend is what users see, backend handles logic and data.",
+    "author": "David",
+    "created_at": "2026-04-17T16:45:00Z",
+    "id": "5"
+  },
+  {
+    "id": 6,
+    "title": "CSS Flexbox Guide",
+    "content": "Flexbox helps you design flexible and responsive layouts.",
+    "author": "Lilit",
+    "created_at": "2026-04-17T11:00:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Git and GitHub",
+    "content": "Version control is essential for tracking code changes.",
+    "author": "Karen",
+    "created_at": "2026-04-16T18:25:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Debugging JavaScript",
+    "content": "Use console.log and browser dev tools to find errors.",
+    "author": "Narek",
+    "created_at": "2026-04-16T13:15:00Z"
+  },
+  {
+    "title": "HTML Structure",
+    "content": "HTML provides the structure of a web page.",
+    "author": "Sona",
+    "created_at": "2026-06-15T09:40:00Z",
+    "id": "9"
+  },
+  {
+    "title": "Learning Programming",
+    "content": "Consistency and practice are key to mastering coding.",
+    "author": "Gor",
+    "created_at": "2026-03-15T09:00:00Z",
+    "id": "10"
+  },
+  {
+    "id": 11,
+    "title": "Frontend vs Backend",
+    "content": "Async/await makes asynchronous code easier to read and write.",
+    "author": "Gor",
+    "created_at": "2026-04-19T09:30:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Introduction to React",
+    "content": "React helps developers build interactive user interfaces.",
+    "author": "Mariam",
+    "created_at": "2026-04-15T10:00:00Z"
+  },
+  {
+    "id": 13,
+    "title": "Working with APIs",
+    "content": "APIs allow applications to communicate with each other.",
+    "author": "Tigran",
+    "created_at": "2026-04-14T12:30:00Z"
+  },
+  {
+    "id": 14,
+    "title": "Node.js Fundamentals",
+    "content": "Node.js enables JavaScript to run outside the browser.",
+    "author": "Ani",
+    "created_at": "2026-04-13T08:45:00Z"
+  },
+  {
+    "id": 15,
+    "title": "Understanding Arrays",
+    "content": "Arrays store multiple values in a single variable.",
+    "author": "Hayk",
+    "created_at": "2026-04-12T14:20:00Z"
+  },
+  {
+    "id": 16,
+    "title": "JavaScript Objects",
+    "content": "Objects help organize related data using key-value pairs.",
+    "author": "Lusine",
+    "created_at": "2026-04-11T09:15:00Z"
+  },
+  {
+    "id": 17,
+    "title": "ES6 Features",
+    "content": "ES6 introduced let, const, arrow functions, and more.",
+    "author": "Arsen",
+    "created_at": "2026-04-10T17:50:00Z"
+  },
+  {
+    "id": 18,
+    "title": "Responsive Design",
+    "content": "Responsive design ensures websites work on all devices.",
+    "author": "Narine",
+    "created_at": "2026-04-09T11:40:00Z"
+  },
+  {
+    "id": 19,
+    "title": "CSS Grid Layout",
+    "content": "CSS Grid provides a powerful system for page layouts.",
+    "author": "Karen",
+    "created_at": "2026-04-08T15:30:00Z"
+  },
+  {
+    "id": 20,
+    "title": "Functions in JavaScript",
+    "content": "Functions allow code reuse and better organization.",
+    "author": "Suren",
+    "created_at": "2026-04-07T13:10:00Z"
+  },
+  {
+    "id": 21,
+    "title": "Understanding DOM",
+    "content": "The DOM represents a webpage as a tree structure.",
+    "author": "Emma",
+    "created_at": "2026-04-06T09:00:00Z"
+  },
+  {
+    "id": 22,
+    "title": "Event Handling",
+    "content": "Events make web pages interactive and dynamic.",
+    "author": "Vardan",
+    "created_at": "2026-04-05T16:20:00Z"
+  },
+  {
+    "id": 23,
+    "title": "Promises Explained",
+    "content": "Promises help manage asynchronous operations in JavaScript.",
+    "author": "Lilit",
+    "created_at": "2026-04-04T10:50:00Z"
+  },
+  {
+    "id": 24,
+    "title": "Fetch API Guide",
+    "content": "Fetch API is used to make HTTP requests in JavaScript.",
+    "author": "Gor",
+    "created_at": "2026-04-03T12:00:00Z"
+  },
+  {
+    "id": 25,
+    "title": "Introduction to TypeScript",
+    "content": "TypeScript adds static typing to JavaScript.",
+    "author": "Anna",
+    "created_at": "2026-04-02T08:25:00Z"
+  },
+  {
+    "id": 26,
+    "title": "REST API Basics",
+    "content": "REST is a common architecture for web services.",
+    "author": "David",
+    "created_at": "2026-04-01T18:15:00Z"
+  },
+  {
+    "id": 27,
+    "title": "JSON Explained",
+    "content": "JSON is a lightweight format for storing and exchanging data.",
+    "author": "Sona",
+    "created_at": "2026-03-31T14:45:00Z"
+  },
+  {
+    "id": 28,
+    "title": "Authentication Basics",
+    "content": "Authentication verifies the identity of users.",
+    "author": "Arman",
+    "created_at": "2026-03-30T11:20:00Z"
+  },
+  {
+    "id": 29,
+    "title": "Authorization Concepts",
+    "content": "Authorization determines what users can access.",
+    "author": "Narek",
+    "created_at": "2026-03-29T09:40:00Z"
+  },
+  {
+    "id": 30,
+    "title": "Database Introduction",
+    "content": "Databases store and organize application data.",
+    "author": "Hayk",
+    "created_at": "2026-03-28T17:00:00Z"
+  },
+  {
+    "id": 31,
+    "title": "SQL Fundamentals",
+    "content": "SQL is used to manage and query relational databases.",
+    "author": "Ani",
+    "created_at": "2026-03-27T13:30:00Z"
+  },
+  {
+    "id": 32,
+    "title": "MongoDB Basics",
+    "content": "MongoDB stores data in flexible JSON-like documents.",
+    "author": "Mariam",
+    "created_at": "2026-03-26T10:10:00Z"
+  },
+  {
+    "id": 33,
+    "title": "Web Security",
+    "content": "Security practices help protect applications and users.",
+    "author": "Karen",
+    "created_at": "2026-03-25T15:50:00Z"
+  },
+  {
+    "id": 34,
+    "title": "Cross-Origin Requests",
+    "content": "CORS controls how resources are shared between domains.",
+    "author": "Lusine",
+    "created_at": "2026-03-24T12:40:00Z"
+  },
+  {
+    "id": 35,
+    "title": "Error Handling",
+    "content": "Proper error handling improves application reliability.",
+    "author": "Tigran",
+    "created_at": "2026-03-23T09:25:00Z"
+  },
+  {
+    "id": 36,
+    "title": "Async Programming",
+    "content": "Asynchronous programming improves responsiveness.",
+    "author": "Emma",
+    "created_at": "2026-03-22T14:15:00Z"
+  },
+  {
+    "id": 37,
+    "title": "Web Performance",
+    "content": "Optimizing performance creates faster user experiences.",
+    "author": "Suren",
+    "created_at": "2026-03-21T11:35:00Z"
+  },
+  {
+    "id": 38,
+    "title": "Browser Storage",
+    "content": "LocalStorage and SessionStorage store data in browsers.",
+    "author": "Narine",
+    "created_at": "2026-03-20T16:05:00Z"
+  },
+  {
+    "id": 39,
+    "title": "Introduction to Testing",
+    "content": "Testing helps ensure software works correctly.",
+    "author": "Arsen",
+    "created_at": "2026-03-19T10:45:00Z"
+  },
+  {
+    "id": 40,
+    "title": "Unit Testing",
+    "content": "Unit tests verify small pieces of code independently.",
+    "author": "Anna",
+    "created_at": "2026-03-18T13:20:00Z"
+  },
+  {
+    "id": 41,
+    "title": "Git Branches",
+    "content": "Branches allow parallel development workflows.",
+    "author": "David",
+    "created_at": "2026-03-17T09:55:00Z"
+  },
+  {
+    "id": 42,
+    "title": "Merging Code",
+    "content": "Merging combines changes from different branches.",
+    "author": "Gor",
+    "created_at": "2026-03-16T15:10:00Z"
+  },
+  {
+    "id": 43,
+    "title": "Code Reviews",
+    "content": "Code reviews improve quality and knowledge sharing.",
+    "author": "Karen",
+    "created_at": "2026-03-15T11:40:00Z"
+  },
+  {
+    "id": 44,
+    "title": "Clean Code Principles",
+    "content": "Readable code is easier to maintain and scale.",
+    "author": "Lilit",
+    "created_at": "2026-03-14T17:20:00Z"
+  },
+  {
+    "id": 45,
+    "title": "Software Architecture",
+    "content": "Architecture defines the structure of software systems.",
+    "author": "Hayk",
+    "created_at": "2026-03-13T10:30:00Z"
+  },
+  {
+    "id": 46,
+    "title": "Microservices Overview",
+    "content": "Microservices split applications into smaller services.",
+    "author": "Ani",
+    "created_at": "2026-03-12T14:50:00Z"
+  },
+  {
+    "id": 47,
+    "title": "Docker Basics",
+    "content": "Docker packages applications into portable containers.",
+    "author": "Mariam",
+    "created_at": "2026-03-11T08:40:00Z"
+  },
+  {
+    "id": 48,
+    "title": "CI/CD Introduction",
+    "content": "CI/CD automates testing and deployment processes.",
+    "author": "Tigran",
+    "created_at": "2026-03-10T16:30:00Z"
+  },
+  {
+    "id": 49,
+    "title": "Cloud Computing",
+    "content": "Cloud platforms provide scalable computing resources.",
+    "author": "Sona",
+    "created_at": "2026-03-09T12:15:00Z"
+  },
+  {
+    "id": 50,
+    "title": "Web Development Roadmap",
+    "content": "Learning HTML, CSS, JavaScript, and backend tools is a solid path.",
+    "author": "Arman",
+    "created_at": "2026-03-08T09:00:00Z"
+  },
+  {
+    "id": 51,
+    "title": "Career in Programming",
+    "content": "Building projects is one of the best ways to gain experience.",
+    "author": "Narek",
+    "created_at": "2026-03-07T15:45:00Z"
+  },
+  {
+    "id": 52,
+    "title": "React Fundamentals",
+    "content": "React is a JavaScript library for building user interfaces.",
+    "author": "Anna",
+    "created_at": "2026-03-06T11:20:00Z"
+  },
+  {
+    "id": 53,
+    "title": "Node.js Basics",
+    "content": "Node.js allows JavaScript to run on the server side.",
+    "author": "Tigran",
+    "created_at": "2026-03-05T14:10:00Z"
+  },
+  {
+    "id": 54,
+    "title": "REST API Concepts",
+    "content": "REST APIs enable communication between applications.",
+    "author": "Mariam",
+    "created_at": "2026-03-04T09:30:00Z"
+  },
+  {
+    "id": 55,
+    "title": "Git Branching",
+    "content": "Branches help developers work on features independently.",
+    "author": "Arman",
+    "created_at": "2026-03-03T17:45:00Z"
+  },
+  {
+    "id": 56,
+    "title": "Database Indexes",
+    "content": "Indexes improve query performance in databases.",
+    "author": "Sona",
+    "created_at": "2026-03-02T10:15:00Z"
+  },
+  {
+    "id": 57,
+    "title": "CSS Flexbox",
+    "content": "Flexbox simplifies responsive layouts.",
+    "author": "Narek",
+    "created_at": "2026-03-01T13:00:00Z"
+  },
+  {
+    "id": 58,
+    "title": "JavaScript Arrays",
+    "content": "Arrays store multiple values in a single variable.",
+    "author": "Anna",
+    "created_at": "2026-02-28T09:20:00Z"
+  },
+  {
+    "id": 59,
+    "title": "Promises Explained",
+    "content": "Promises handle asynchronous operations in JavaScript.",
+    "author": "Tigran",
+    "created_at": "2026-02-27T15:50:00Z"
+  },
+  {
+    "id": 60,
+    "title": "TypeScript Intro",
+    "content": "TypeScript adds static typing to JavaScript.",
+    "author": "Mariam",
+    "created_at": "2026-02-26T12:40:00Z"
+  },
+  {
+    "id": 61,
+    "title": "MongoDB Basics",
+    "content": "MongoDB is a popular NoSQL database.",
+    "author": "Arman",
+    "created_at": "2026-02-25T08:25:00Z"
+  },
+  {
+    "id": 62,
+    "title": "Express Framework",
+    "content": "Express helps build web applications with Node.js.",
+    "author": "Sona",
+    "created_at": "2026-02-24T14:10:00Z"
+  },
+  {
+    "id": 63,
+    "title": "Authentication Methods",
+    "content": "Authentication verifies user identity.",
+    "author": "Narek",
+    "created_at": "2026-02-23T11:35:00Z"
+  },
+  {
+    "id": 64,
+    "title": "JWT Tokens",
+    "content": "JWT is commonly used for secure authentication.",
+    "author": "Anna",
+    "created_at": "2026-02-22T16:20:00Z"
+  },
+  {
+    "id": 65,
+    "title": "Frontend vs Backend",
+    "content": "Frontend handles UI while backend manages logic and data.",
+    "author": "Tigran",
+    "created_at": "2026-02-21T09:45:00Z"
+  },
+  {
+    "id": 66,
+    "title": "Responsive Design",
+    "content": "Responsive design adapts websites to different screen sizes.",
+    "author": "Mariam",
+    "created_at": "2026-02-20T10:00:00Z"
+  },
+  {
+    "id": 67,
+    "title": "API Testing",
+    "content": "Testing APIs ensures reliability and correctness.",
+    "author": "Arman",
+    "created_at": "2026-02-19T13:10:00Z"
+  },
+  {
+    "id": 68,
+    "title": "GraphQL Basics",
+    "content": "GraphQL provides flexible data querying.",
+    "author": "Sona",
+    "created_at": "2026-02-18T15:00:00Z"
+  },
+  {
+    "id": 69,
+    "title": "Web Security",
+    "content": "Security practices help protect applications.",
+    "author": "Narek",
+    "created_at": "2026-02-17T08:30:00Z"
+  },
+  {
+    "id": 70,
+    "title": "Cross-Origin Requests",
+    "content": "CORS controls resource sharing across domains.",
+    "author": "Anna",
+    "created_at": "2026-02-16T12:00:00Z"
+  },
+  {
+    "id": 71,
+    "title": "HTML Semantic Tags",
+    "content": "Semantic tags improve accessibility and SEO.",
+    "author": "Tigran",
+    "created_at": "2026-02-15T14:20:00Z"
+  },
+  {
+    "id": 72,
+    "title": "Async Programming",
+    "content": "Async programming improves application responsiveness.",
+    "author": "Mariam",
+    "created_at": "2026-02-14T09:15:00Z"
+  },
+  {
+    "id": 73,
+    "title": "WebSockets",
+    "content": "WebSockets enable real-time communication.",
+    "author": "Arman",
+    "created_at": "2026-02-13T17:00:00Z"
+  },
+  {
+    "id": 74,
+    "title": "Caching Strategies",
+    "content": "Caching reduces server load and speeds up applications.",
+    "author": "Sona",
+    "created_at": "2026-02-12T10:50:00Z"
+  },
+  {
+    "id": 75,
+    "title": "Linux Commands",
+    "content": "Basic Linux commands help manage systems efficiently.",
+    "author": "Narek",
+    "created_at": "2026-02-11T11:25:00Z"
+  },
+  {
+    "id": 76,
+    "title": "Agile Development",
+    "content": "Agile focuses on iterative software delivery.",
+    "author": "Anna",
+    "created_at": "2026-02-10T15:40:00Z"
+  },
+  {
+    "id": 77,
+    "title": "Scrum Framework",
+    "content": "Scrum organizes teamwork through short sprints.",
+    "author": "Tigran",
+    "created_at": "2026-02-09T08:15:00Z"
+  },
+  {
+    "id": 78,
+    "title": "Unit Testing",
+    "content": "Unit tests validate small pieces of code.",
+    "author": "Mariam",
+    "created_at": "2026-02-08T13:30:00Z"
+  },
+  {
+    "id": 79,
+    "title": "Integration Testing",
+    "content": "Integration tests verify component interactions.",
+    "author": "Arman",
+    "created_at": "2026-02-07T10:40:00Z"
+  },
+  {
+    "id": 80,
+    "title": "Object-Oriented Programming",
+    "content": "OOP organizes code using classes and objects.",
+    "author": "Sona",
+    "created_at": "2026-02-06T09:00:00Z"
+  },
+  {
+    "id": 81,
+    "title": "Design Patterns",
+    "content": "Design patterns provide reusable software solutions.",
+    "author": "Narek",
+    "created_at": "2026-02-05T16:15:00Z"
+  },
+  {
+    "id": 82,
+    "title": "Software Architecture",
+    "content": "Software architecture defines the structure of applications.",
+    "author": "Anna",
+    "created_at": "2026-02-04T09:20:00Z"
+  },
+  {
+    "id": 83,
+    "title": "Microservices",
+    "content": "Microservices divide applications into independent services.",
+    "author": "Tigran",
+    "created_at": "2026-02-03T11:40:00Z"
+  },
+  {
+    "id": 84,
+    "title": "Load Balancing",
+    "content": "Load balancing distributes traffic across servers.",
+    "author": "Mariam",
+    "created_at": "2026-02-02T14:15:00Z"
+  },
+  {
+    "id": 85,
+    "title": "Serverless Computing",
+    "content": "Serverless platforms execute code without managing servers.",
+    "author": "Arman",
+    "created_at": "2026-02-01T10:30:00Z"
+  },
+  {
+    "id": 86,
+    "title": "Domain Driven Design",
+    "content": "DDD focuses on modeling software around business domains.",
+    "author": "Sona",
+    "created_at": "2026-01-31T15:10:00Z"
+  },
+  {
+    "id": 87,
+    "title": "Data Structures",
+    "content": "Data structures organize and store data efficiently.",
+    "author": "Narek",
+    "created_at": "2026-01-30T09:45:00Z"
+  },
+  {
+    "id": 88,
+    "title": "Algorithms Basics",
+    "content": "Algorithms solve problems through step-by-step instructions.",
+    "author": "Anna",
+    "created_at": "2026-01-29T13:25:00Z"
+  },
+  {
+    "id": 89,
+    "title": "Sorting Algorithms",
+    "content": "Sorting algorithms arrange data in a specific order.",
+    "author": "Tigran",
+    "created_at": "2026-01-28T16:00:00Z"
+  },
+  {
+    "id": 90,
+    "title": "Search Algorithms",
+    "content": "Search algorithms help locate data efficiently.",
+    "author": "Mariam",
+    "created_at": "2026-01-27T11:35:00Z"
+  },
+  {
+    "id": 91,
+    "title": "Big O Notation",
+    "content": "Big O measures algorithm performance and scalability.",
+    "author": "Arman",
+    "created_at": "2026-01-26T08:50:00Z"
+  },
+  {
+    "id": 92,
+    "title": "Recursion",
+    "content": "Recursion solves problems by calling the same function repeatedly.",
+    "author": "Sona",
+    "created_at": "2026-01-25T12:20:00Z"
+  },
+  {
+    "id": 93,
+    "title": "Dynamic Programming",
+    "content": "Dynamic programming optimizes solutions using stored results.",
+    "author": "Narek",
+    "created_at": "2026-01-24T14:40:00Z"
+  },
+  {
+    "id": 94,
+    "title": "Binary Trees",
+    "content": "Binary trees are hierarchical data structures.",
+    "author": "Anna",
+    "created_at": "2026-01-23T10:10:00Z"
+  },
+  {
+    "id": 95,
+    "title": "Hash Tables",
+    "content": "Hash tables provide fast key-value lookups.",
+    "author": "Tigran",
+    "created_at": "2026-01-22T15:30:00Z"
+  },
+  {
+    "id": 96,
+    "title": "Queues and Stacks",
+    "content": "Queues and stacks are fundamental linear data structures.",
+    "author": "Mariam",
+    "created_at": "2026-01-21T09:55:00Z"
+  },
+  {
+    "id": 97,
+    "title": "Concurrency",
+    "content": "Concurrency allows multiple tasks to progress simultaneously.",
+    "author": "Arman",
+    "created_at": "2026-01-20T13:15:00Z"
+  },
+  {
+    "id": 98,
+    "title": "Multithreading",
+    "content": "Multithreading improves performance through parallel execution.",
+    "author": "Sona",
+    "created_at": "2026-01-19T16:45:00Z"
+  },
+  {
+    "id": 99,
+    "title": "Memory Management",
+    "content": "Memory management controls allocation and release of resources.",
+    "author": "Narek",
+    "created_at": "2026-01-18T11:00:00Z"
+  },
+  {
+    "id": 100,
+    "title": "Software Maintenance",
+    "content": "Maintaining software ensures reliability and long-term usability.",
+    "author": "Anna",
+    "created_at": "2026-01-17T14:20:00Z"
+  }
+]

@@ -5,24 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="scriptjs" href="server.js">
-    <link rel="stylecss" href="style.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="script" href="../server.js">
+    <link rel="script" href="./js/script.js">
 </head>
 
 <body>
 
-    <form action="http://localhost:3000/post" method="post">
-        <input type="text" name="name" placeholder="name"><br>
-        <input type="text" name="title" placeholder="title"><br>
-        <input type="text" name="content" placeholder="content"><br>
-        <input type="text" name="author" placeholder="author"><br>
-        <input type="text" name="created_at" placeholder="created_at"><br>
-        <input type="submit" value="Submit">
-    </form>
+    <input type="text" id="search" placeholder="Search posts"><br>
+
+    <button type="submit" onclick="createButton()">Create Post</button>
+
 
 
     <div class="products">
-        <table>
+        <table border="1">
             <tr>
                 <th>ID</th>
                 <th>Title</th>
@@ -35,46 +32,34 @@
     </div>
 
 
+    <form class="modal" action="http://localhost:3000/post" method="post">
+        <input type="hidden" name="postId">
+        <input type="text" name="newtitle" placeholder="NewTitle"><br>
+        <br>
+        <input type="text" name="newcontent" placeholder="NewContent"><br>
+        <br>
+        <input type="text" name="newauthor" placeholder="NewAuthor"><br>
+        <br>
+        <input type="text" name="newcreated_at" placeholder="NewCreated_At"><br>
+        <br>
+        <input type="submit" value="Submit">
+        <button type="button" onclick="closeButton()">Close</button>
+    </form><br>
 
-    <script>
-        fetch('http://localhost:3000/post')
-            .then(result => result.json())
-            .then(data => {
-                renderProducts(data)
-                products = data;
+    <select class="perPage" onchange="fetchProducts(document.querySelector('#search').value, 1 ,this.value)">
+        <option value="5">5 per page</option>
+        <option value="10">10 per page</option>
+        <option value="25">25 per page</option>
+        <option value="50">50 per page</option>
+        <option value="100">100 per page</option>
+    </select>
+    <div class="pagination">
+        <button class="nav-btn" onclick="changePage(-1)">←</button>
+        <div class="paginationContainer"></div>
+        <button class="nav-btn" onclick="changePage(1)">→</button>
+    </div>
 
-            })
-        function renderProducts(products) {
-
-
-            let productsdiv = document.querySelector(".tableProducts")
-
-            productsdiv.innerHTML = ""
-            products.forEach(product => {
-                productsdiv.innerHTML += `<table class="tableStyle" border="1">
-                <th>${product.id}</th>
-                <td>${product.title}</td>
-                <td>${product.content}</td>
-                <td>${product.author}</td>
-                <td>${product.created_at}</td>
-                <td><button onclick="deleteProduct(${product.id})">Delete</button></td>
-                <td><button onclick="editProduct(${product.id})">Edit</button></td>
-            </table>`
-            });
-
-        }
-        function deleteProduct(id) {
-            fetch(`http://localhost:3000/post/${id}`, {
-                method: 'DELETE'
-            })
-                .then(result => result.json())
-                .then(data => {
-                    renderProducts(data)
-                })
-        }
-
-
-
+    <script src="./js/script.js">
     </script>
 </body>
 
